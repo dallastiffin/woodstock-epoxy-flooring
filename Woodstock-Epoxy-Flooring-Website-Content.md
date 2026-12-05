@@ -134,6 +134,10 @@ We install epoxy flooring to the same standard whether the address is in town or
 
 We keep an eye on how other independent shops handle the same climate problems, since a coating that fails in Alberta or the Maritimes for a different reason than it would here still teaches you something about margins of error. For homeowners comparing notes across the region, [epoxy flooring contractors in Airdrie, Alberta](https://airdrieepoxyflooring.com) are solving for chinook-driven thermal swings rather than road salt, while [epoxy flooring services in Caledon](https://www.caledonepoxyflooring.com) deal with the same Southern Ontario freeze-thaw pattern plus Niagara Escarpment drainage quirks. Further east, [epoxy flooring installers in Cape Breton](https://capebretonepoxyflooring.com) work around coastal humidity more than cold snaps, and [Chatham epoxy flooring specialists](https://chathamepoxyflooring.com) see the same Lake Erie-influenced booking calendar and brine exposure Woodstock does. Closer to home, [Brantford Epoxy Flooring](https://www.brantfordepoxyflooring.com/) works the same freeze-thaw belt, so the same prep questions apply there. It's a reminder that "epoxy flooring" isn't one uniform product; the prep and cure schedule has to answer to whatever the local slab and climate are actually doing.
 
+## Need Concrete Work Done Too?
+
+Epoxy flooring goes over concrete that is already poured. New outdoor concrete is a separate trade. West of us toward Lake Huron, this crew pours [concrete driveways in Sarnia](https://sarniabedrockconcrete.com/concrete-driveways) and stamped patios across Lambton County. Let a new slab cure fully before you book a coating.
+
 ## Frequently Asked Questions
 
 ### Is epoxy flooring a good fit for a Woodstock garage built before 1980?
